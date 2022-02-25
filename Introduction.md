@@ -1,0 +1,4 @@
+# RESUME
+
+* Personal Info
+* Academics
